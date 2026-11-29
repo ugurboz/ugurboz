@@ -28,6 +28,25 @@ Fırat Üniversitesi'nde Yazılım Mühendisliği öğrencisiyim. Gerçek kullan
   <img src="https://skillicons.dev/icons?i=docker,vercel,githubactions,git,linux,apple&perline=12" alt="Araçlar" />
 </p>
 
+### GitHub İstatistikleri
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=ugurboz&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub istatistikleri" />
+  <img width="48%" src="https://streak-stats.demolab.com/?user=ugurboz&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ugurboz&layout=compact&theme=tokyonight&hide_border=true" alt="En çok kullanılan diller" />
+</p>
+
+### 🐍 Katkı Yılanı
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ugurboz/ugurboz/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ugurboz/ugurboz/output/github-contribution-grid-snake.svg" />
+  <img alt="Katkı yılanı animasyonu" src="https://raw.githubusercontent.com/ugurboz/ugurboz/output/github-contribution-grid-snake.svg" />
+</picture>
+
 ### İletişim
 
 [![E-posta](https://img.shields.io/badge/E--posta-iletisim.ugurboz%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:iletisim.ugurboz@gmail.com)
