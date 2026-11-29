@@ -41,11 +41,7 @@ Fırat Üniversitesi'nde Yazılım Mühendisliği öğrencisiyim. Gerçek kullan
 
 ### 🐍 Katkı Yılanı
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ugurboz/ugurboz/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ugurboz/ugurboz/output/github-contribution-grid-snake.svg" />
-  <img alt="Katkı yılanı animasyonu" src="https://raw.githubusercontent.com/ugurboz/ugurboz/output/github-contribution-grid-snake.svg" />
-</picture>
+![Katkı yılanı animasyonu](https://raw.githubusercontent.com/ugurboz/ugurboz/output/github-contribution-grid-snake.svg)
 
 ### İletişim
 
