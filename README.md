@@ -10,7 +10,7 @@ Fırat Üniversitesi'nde Yazılım Mühendisliği öğrencisiyim. Gerçek kullan
 
 | Proje | Ne yapar | Teknolojiler |
 |---|---|---|
-| [**OpenChef**](https://github.com/ugurboz/openchef) | Claude Code, Codex ve Antigravity CLI'larını tek akışta yönetir: planlar, izole git worktree'lerde uygular, gerçek komutlarla doğrular, farklı sağlayıcıların ajanlarına birbirini inceletir. Kota biten abonelikten diğerine geçer. | Rust · Go (ilk sürüm) |
+| [**OpenChef**](https://github.com/ugurboz/openchef) | Claude Code, Codex ve Antigravity CLI'larını tek akışta yönetir: planlar, izole git worktree'lerde uygular, gerçek komutlarla doğrular, farklı sağlayıcıların ajanlarına birbirini inceletir. Kota biten abonelikten diğerine geçer. | Rust |
 | [**Odak**](https://odak-drab.vercel.app) | Telefon ve web arasında senkron çalışan ücretsiz görev yöneticisi. Üniversite dönemi, ders ve sınav takibi; MCP sunucusu ile AI asistanlarına açık. | Expo · TypeScript · Supabase · Playwright |
 | [**SahaBook**](https://sahabook.vercel.app) | Halı saha rezervasyon platformu. Oyuncu saha bulur, saat seçer, öder; işletmeci takvim ve fiyatlarını yönetir; yönetici platformu denetler. | Next.js · NestJS · Prisma · PostgreSQL · Redis |
 | **Yurdum Yanımda** | KYK yurtları için yemek menüsü, öğün saatleri, puan/yorum ve yurt duyuruları sunan mobil uygulama. Yayın hazırlığında. | Expo · TypeScript · Supabase |
