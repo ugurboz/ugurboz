@@ -17,6 +17,7 @@ Fırat Üniversitesi'nde Yazılım Mühendisliği öğrencisiyim. Gerçek kullan
 | [**GSB Wi-Fi Manager**](https://github.com/ugurboz/GSB-Wifi-Manager) | KYK/GSB yurt Wi-Fi portalına otomatik giriş; çoklu hesap, kota takibi ve bağlantı kopunca kendini onarma. | Python · macOS · Windows |
 | [**MacSweeper Pro**](https://github.com/ugurboz/macsweeper) | macOS'ta kaldırılan uygulamalardan kalan dosyaları bulup güvenle temizleyen açık kaynak araç. | Python |
 | [**Puf Örgü**](https://puf-orgu-web.vercel.app) | El yapımı örgü ürünleri satan bir işletme için ürün kataloğu, WhatsApp siparişi ve admin paneli. | Next.js · Prisma · Supabase |
+| [**FlowGenAI**](https://github.com/YunusYesilordek/FlowGenAI) | Doğal dille yazılan gereksinimi yapay zekâ ile analiz edip use case diyagramına (PlantUML ve D2) dönüştüren web uygulaması. Ekip projesi. | React · Python · FastAPI · OpenAI API |
 
 <sub>Odak, SahaBook ve Yurdum Yanımda'nın kaynak kodu özeldir; canlı sürümlere linklerden ulaşılabilir.</sub>
 
